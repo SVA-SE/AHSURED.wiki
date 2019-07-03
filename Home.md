@@ -11,7 +11,7 @@ Note that the term ‘reporting’ in this context does not refer to the procedu
 
 <br/>
 
-> :point_right: The choice of a Wiki format was motivated by the fact that refinements and improvements of the guidelines are both expected and welcome, so **feel free to contribute**! 
+> :point_right: The choice of a Wiki format was motivated by the fact that refinements and improvements of the guidelines are both expected and welcome, so **feel free to contribute** by sending your comments to ahsured@sva.se. 
 
 <br/><br/>
 
