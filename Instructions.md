@@ -20,7 +20,7 @@ A detailed description of each item within the aforementioned sections is provid
 
 &nbsp;
 
-Note that some items in the checklist might be critical to report for some surveillance objective but optional for others. Therefore, for each of the four surveillance objectives it has been indicated whether each item is critical or optional to report, by using the following color coding: 
+Note that some items in the checklist might be critical to report for some surveillance objectives but optional for others. Therefore, for each of the four surveillance objectives it has been indicated whether each item is critical or optional to report, by using the following color coding: 
 
 | Disease status  | Surveillance objective   | abbreviation| Critical item| Optional item| Irrelevant item|
 | :---         |  :---         |     :---:      | :---: | :---:  | :---: |
