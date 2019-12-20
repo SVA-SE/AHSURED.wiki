@@ -34,4 +34,5 @@ This is an example of how the architecture of surveillace can be described:
 
 &nbsp;
 
-:arrow_right: [**Go to Instructions**](https://github.com/SVA-SE/AHSURED/wiki/Instructions)
+:arrow_right: [**Go to Instructions**](https://github.com/SVA-SE/AHSURED/wiki/Instructions)  
+:arrow_right: [**Read more about development process**](https://github.com/SVA-SE/AHSURED/wiki/Development-process)
