@@ -51,7 +51,12 @@
 |**10. INTERPRETATION**||||
 | 10.1 Surveillance interpretation| :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:|
 |**11. REFERENCES**||||
-| 11.1 References | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:|
+| 11.1 References | :heavy_check_mark: | :heavy_check_mark:| :heavy_check_mark:| :heavy_check_mark:|  
+  
+
+
+  
+:arrow_right: [**Read more about the AHSURED development process**](https://github.com/SVA-SE/AHSURED/wiki/Development-process)
 
 
 
