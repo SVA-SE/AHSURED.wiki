@@ -24,15 +24,25 @@ Surveillance information is gathered through surveillance systems.
 
 ![SS-SC](https://raw.githubusercontent.com/SVA-SE/AHSURED/master/img/SS-SC_small.png)  
 
+Surveillance data can be gathered in different ways:
+- **ACTIVE SURVEILLANCE**: Investigator-initiated collection of animal health related data using a defined protocol to perform actions that are scheduled in advance. Decisions about whether information is collected, and what information should be collected from which animals is made by the investigator. Also: Proactive surveillance.  
+- **PASSIVE SURVEILLANCE**: Observer-initiated provision of animal health related data (e.g. voluntary notification of suspect disease) or the use of existing data for surveillance. Decisions about whether information is provided, and what information is provided from which animals is made by the data provider.  
+- **ENHANCED PASSIVE SURVEILLANCE**: Observer-initiated provision of animal health related data with active investigator involvement e.g. by actively encouraging producers to report certain types of disease or by active follow up of suspect disease reports.  
+
+&nbsp;
+
+Additional relevant terminology can be found in the **RISKSUR project** at https://www.fp7-risksur.eu/terminology/
+
 <br/><br/>
 ## Example  
 Understanding the process that led to a surveillance outcome is fundamental to correctly interpret the results. In fact, a surveillance outcome (e.g. 2 positive samples out of 100 tested) provides reliable information on health hazard occurrence only when put into a context. This can be done by describing the design/architecture of the surveillance activities (components) within the specific epidemiological situation (context) where they operate.   
 
-This is an example of how the architecture of surveillace can be described:
+This is a fictional example of how the architecture of surveillance can be described:
 
 ![Surveillance Example](https://raw.githubusercontent.com/SVA-SE/AHSURED/master/img/Example.png)
 
 &nbsp;
+
 
 :arrow_right: [**Go to Instructions**](https://github.com/SVA-SE/AHSURED/wiki/Instructions)  
 :arrow_right: [**Read more about development process**](https://github.com/SVA-SE/AHSURED/wiki/Development-process)
