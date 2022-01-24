@@ -18,7 +18,9 @@ Describe the historical status of the hazard in the geographical area and popula
 Explain how the information collected is being used to inform policy decisions (e.g. to eradicate or manage the occurrence of disease or inform trade).   
 See intermediate (pink) circle in the picture for clarifications. 
 
-![Surveillance Objective](https://raw.githubusercontent.com/SVA-SE/AHSURED/master/img/SurvObj.png)  
+<img src="https://raw.githubusercontent.com/SVA-SE/AHSURED/master/img/SurvObj_corr.png" width="800">
+
+(Source: RISKSUR Surveillance Design Framework)
 
 ### 1.6 Surveillance objective 
 Clearly state the overarching surveillance objective(s), as a function of the assumed disease situation and surveillance purpose. Refer to the picture above for clarification.  
