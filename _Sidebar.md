@@ -5,3 +5,4 @@
 * [**Items description**](https://github.com/SVA-SE/AHSURED/wiki/Description-of-surveillance-items-in-the-checklist)
 * [**Checklist**](https://github.com/SVA-SE/AHSURED/wiki/AHSURED-checklist)
 * [**Development**](https://github.com/SVA-SE/AHSURED/wiki/Development-process)
+* [**Citation & License**](https://github.com/SVA-SE/AHSURED/wiki/Citation-&-license)
